@@ -1,0 +1,37 @@
+{
+  "perfil": {
+    "nombre": "Luis Zabdiel Lino Ramírez",
+    "titulo": "Desarrollador Web y Estudiante de Noveno Cuatrimestre",
+    "descripcion": "Apasionado por las nuevas tecnologías y documentación técnica."
+  },
+  "educacion": [
+    {
+      "institucion": "Universidad CUSAM",
+      "titulo": "Ingeniería en Software",
+      "año": "2023"
+    }
+  ],
+  "experiencia": [
+    {
+      "empresa": "Preparatoria local",
+      "rol": "Servicio Social - Equipo de IT",
+      "periodo": "2025 (actual)"
+    },
+    {
+      "empresa": "Medtronic",
+      "rol": "Soporte Técnico / Backend",
+      "periodo": "2019–2023"
+    },
+    {
+      "empresa": "TechCorp",
+      "rol": "Backend Developer",
+      "periodo": "2021–2025"
+    }
+  ],
+  "habilidades": [
+    "Flask",
+    "App Inventor",
+    "PowerShell",
+    "API Integration"
+  ]
+}
